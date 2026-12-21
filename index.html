@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Retachi – منصة السادس العلمي العراقي</title>
+<meta name="theme-color" content="#14284b">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="top"><a href="#/" class="brand" aria-label="Retachi الرئيسية"><img class="brand-mark" src="/icons/retachi-logo.svg" alt="Retachi"><span class="brand-name">Retachi</span></a>
+<div class="tools"><span id="offline" hidden>بدون إنترنت</span><button class="ico" data-act="sound" id="soundBtn" aria-label="الصوت">🔊</button><button class="ico" data-act="theme" aria-label="الوضع الليلي">🌓</button></div></header>
+<main id="app" aria-live="polite"><p class="center muted">جارٍ التحميل…</p></main>
+<nav id="bottom" hidden>
+<a href="#/" data-n="home">🏠<small>الرئيسية</small></a>
+<a href="#/subjects" data-n="subjects">📚<small>المواد</small></a>
+<a href="#/exams" data-n="exams">📝<small>الاختبارات</small></a>
+<a href="#/tutor" data-n="tutor">🤖<small>المساعد الذكي</small></a>
+<a href="#/more" data-n="more">☰<small>المزيد</small></a>
+</nav>
+<div id="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
