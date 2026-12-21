@@ -1,2 +1,2 @@
 # Retachi- 
-Retachi educational platfrom new 
+Retachi educational platfrom 
